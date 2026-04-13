@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../datos basicos/datos basicos.vcxproj" Id="faf57478-b378-47f0-9156-96eeaada89db" />
+  <Project Path="../ejercicio - operaciónes aritmeticas/ejercicio - operaciónes aritmeticas.vcxproj" Id="837264d2-b2c5-4c72-aa49-9825415dbecb" />
+  <Project Path="../Ejercicio 2 - operaciónes aritmeticas/Ejercicio 2 - operaciónes aritmeticas.vcxproj" Id="30e79b0c-63ef-438a-b4b0-c8e901c89de1" />
+  <Project Path="../Lectura o entradas de datos/Lectura o entradas de datos.vcxproj" Id="1821cfe1-3212-4a8e-b752-9d591c7922af" />
+  <Project Path="Project1.vcxproj" Id="f943ff28-b48c-4545-98ab-97973c9e529e" />
+</Solution>
